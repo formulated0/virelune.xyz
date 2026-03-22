@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>projects — virelune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">virelune<span class="cursor-blink">_</span></a>
+      <ul class="nav-links">
+        <li><a href="/about/">about</a></li>
+        <li><a href="/projects/" class="active">projects</a></li>
+        <li><a href="/writing/">writing</a></li>
+        <li><a href="/links/">links</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/about/">about</a>
+      <a href="/projects/">projects</a>
+      <a href="/writing/">writing</a>
+      <a href="/links/">links</a>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-inner">
+
+      <div class="page-header">
+        <p class="page-breadcrumb"><a href="/">virelune</a> / projects</p>
+        <h1>projects<span class="dot">.</span></h1>
+        <p class="page-sub">things i've built, finished or otherwise.</p>
+      </div>
+
+      <!-- ── PROJECT LIST ──────────────────────────────────────── -->
+      <!-- To add a project:
+           1. Copy one <article class="project-card"> block below
+           2. Create a new folder: projects/your-project-name/
+           3. Copy _template.html into it as index.html
+           4. Update the href below to match the folder name      -->
+
+      <div class="projects-list">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-active">active</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span><span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/project-name/">view →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-done">done</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span><span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/another-project/">view →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-wip">wip</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/">—</a>
+        </article>
+
+        <!-- ADD NEW PROJECT CARDS HERE -->
+
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">virelune.xyz</span>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>virelune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/" >virelune<span class="cursor-blink">_</span></a>
+      <ul class="nav-links">
+        <li><a href="/about/">about</a></li>
+        <li><a href="/projects/">projects</a></li>
+        <li><a href="/writing/">writing</a></li>
+        <li><a href="/links/">links</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/about/">about</a>
+      <a href="/projects/">projects</a>
+      <a href="/writing/">writing</a>
+      <a href="/links/">links</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="section hero">
+    <div class="hero-inner">
+	  <p class="hero-label">/vɪˈɾɛluːn/</p>
+      <h1 class="hero-title">virelune<span class="dot">.xyz</span></h1>
+      <p class="hero-sub">a place for whatever i feel like sharing</p>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">
+        sleeping · eating · coding · generally lazing around
+      </p>
+    </div>
+    <div class="hero-corner">virelune.xyz</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2>about</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            hey. i'm virelune. this is my just a small place for me to put whatever i feel like sharing with others and to be a central location to hang out and ramble.
+          </p>
+          <p>
+            i build stuff, write occasionally, and sleep. if something's here, it meant something to me at the time. there's going to be a lot of political commentary here, and that's the way it's meant to be.
+          </p>
+          <p>
+            feel free to look around.
+          </p>
+        </div>
+        <div class="about-meta">
+          <div class="meta-item">
+            <span class="meta-key">location</span>
+            <span class="meta-val">🇵🇱 poland</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-key">interests</span>
+            <span class="meta-val">code, philosophy, music, systems</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-key">contact</span>
+            <span class="meta-val">virelune@virelune.xyz</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2>projects</h2>
+      </div>
+      <div class="projects-list">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-active">active</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span><span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/project-name/">view →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-done">done</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span><span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/another-project/">view →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-status status-wip">wip</span>
+          </div>
+          <h3 class="project-title">TEMPLATE</h3>
+          <p class="project-desc">TEMPLATE</p>
+          <div class="project-tags">
+            <span>TAG</span>
+          </div>
+          <a class="project-link" href="/projects/">—</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2>writing</h2>
+      </div>
+      <div class="blog-list">
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+			<!-- REPLACE THE LINK -->
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section id="links" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">04</span>
+        <h2>links</h2>
+      </div>
+      <p class="links-intro">things i've found worth reading, watching, or remembering.</p>
+      <div class="links-grid">
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>source</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>blog</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>essay</span></li>
+          </ul>
+        </div>
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>util</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>dev</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>app</span></li>
+          </ul>
+        </div>
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>wiki</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>archive</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>misc</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">virelune.xyz</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

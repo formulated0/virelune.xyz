@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: post title -->
+  <title>post title — virelune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <!-- NOTE: two levels deep, so ../../ -->
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">virelune<span class="cursor-blink">_</span></a>
+      <ul class="nav-links">
+        <li><a href="/about/">about</a></li>
+        <li><a href="/projects/">projects</a></li>
+        <li><a href="/writing/" class="active">writing</a></li>
+        <li><a href="/links/">links</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/about/">about</a>
+      <a href="/projects/">projects</a>
+      <a href="/writing/">writing</a>
+      <a href="/links/">links</a>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-inner page-inner--narrow">
+
+      <div class="page-header">
+        <p class="page-breadcrumb">
+          <a href="/">virelune</a> /
+          <a href="/writing/">writing</a> /
+          post-slug <!-- EDIT -->
+        </p>
+
+        <!-- EDIT: post title -->
+        <h1>post title<span class="dot">.</span></h1>
+
+        <!-- EDIT: date and read time -->
+        <div class="post-meta">
+          <time>2025-03-22</time>
+          <span class="meta-sep">·</span>
+          <span>~N min read</span>
+        </div>
+      </div>
+
+      <!-- ── CONTENT ───────────────────────────────────────────── -->
+      <!-- Write freely below. Use <h2> for sections, <p> for prose,
+           <blockquote> for quotes, <pre><code> for code.
+           The .prose class handles all the reading typography.      -->
+
+      <article class="prose">
+
+        <p>
+          Opening paragraph. Get into it quickly — don't warm up,
+          just say the thing.
+        </p>
+
+        <p>
+          Second paragraph. This is where you develop the thought.
+          You can use <em>italics</em> for emphasis or titles,
+          and <strong>bold</strong> sparingly.
+        </p>
+
+        <h2>a section heading</h2>
+        <p>
+          Use h2 headings to break up longer pieces. Don't over-section
+          short posts — let paragraphs breathe.
+        </p>
+
+        <!-- Blockquote example -->
+        <blockquote>
+          Something worth quoting, with attribution if needed.
+        </blockquote>
+
+        <!-- Code block example -->
+        <pre><code>some code here
+if you need it</code></pre>
+
+        <p>
+          Closing thought. Say what you actually think.
+          You don't need a grand conclusion — just land somewhere.
+        </p>
+
+      </article>
+
+      <!-- ── NAV BETWEEN POSTS ──────────────────────────────────── -->
+      <nav class="post-nav">
+        <a href="/writing/" class="post-nav-back">← all writing</a>
+        <!-- EDIT: optionally link to prev/next post -->
+        <!-- <a href="/writing/next-post/" class="post-nav-next">next →</a> -->
+      </nav>
+
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">virelune.xyz</span>
+      <span class="footer-copy">made with intent, not a template.</span>
+    </div>
+  </footer>
+
+  <script src="../../main.js"></script>
+</body>
+</html>

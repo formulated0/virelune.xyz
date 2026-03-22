@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>writing — virelune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">virelune<span class="cursor-blink">_</span></a>
+      <ul class="nav-links">
+        <li><a href="/about/">about</a></li>
+        <li><a href="/projects/">projects</a></li>
+        <li><a href="/writing/" class="active">writing</a></li>
+        <li><a href="/links/">links</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/about/">about</a>
+      <a href="/projects/">projects</a>
+      <a href="/writing/">writing</a>
+      <a href="/links/">links</a>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-inner">
+
+      <div class="page-header">
+        <p class="page-breadcrumb"><a href="/">virelune</a> / writing</p>
+        <h1>writing<span class="dot">.</span></h1>
+        <p class="page-sub">whatever i feel like putting down in words.</p>
+      </div>
+
+      <!-- ── POST LIST ─────────────────────────────────────────── -->
+      <!-- To add a post:
+           1. Copy one <article class="blog-entry"> block below
+           2. Create a new folder: writing/your-post-slug/
+           3. Copy _template.html into it as index.html
+           4. Update the href and content below to match            -->
+
+      <div class="blog-list">
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+			<!-- REPLACE THE LINK -->
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+        <article class="blog-entry">
+          <time class="blog-date">DATE TEMPLATE</time>
+          <div class="blog-body">
+            <h3><a href="/writing/TEMPLATE/">TEMPLATE</a></h3>
+            <p>TEMPLATE</p>
+          </div>
+        </article>
+
+        <!-- ADD NEW ENTRIES HERE (newest first) -->
+
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">virelune.xyz</span>
+      <span class="footer-copy">made with intent, not a template.</span>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
+

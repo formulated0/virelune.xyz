@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>links — virelune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">virelune<span class="cursor-blink">_</span></a>
+      <ul class="nav-links">
+        <li><a href="/about/">about</a></li>
+        <li><a href="/projects/">projects</a></li>
+        <li><a href="/writing/">writing</a></li>
+        <li><a href="/links/" class="active">links</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="/about/">about</a>
+      <a href="/projects/">projects</a>
+      <a href="/writing/">writing</a>
+      <a href="/links/">links</a>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-inner">
+
+      <div class="page-header">
+        <p class="page-breadcrumb"><a href="/">virelune</a> / links</p>
+        <h1>links<span class="dot">.</span></h1>
+        <p class="page-sub">things i've found worth reading, watching, or remembering.</p>
+      </div>
+
+      <!-- ── LINK CATEGORIES ───────────────────────────────────── -->
+      <!-- To add a category: copy a <div class="links-category"> block.
+           To add a link: copy a <li> inside any category.
+           Keep the label short, the type tag even shorter.          -->
+
+      <div class="links-grid">
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>source</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>blog</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>essay</span></li>
+          </ul>
+        </div>
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>util</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>dev</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>app</span></li>
+          </ul>
+        </div>
+
+        <div class="links-category">
+          <h4 class="links-cat-label">// TEMPLATE</h4>
+          <ul>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>wiki</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>archive</span></li>
+            <li><a href="#" target="_blank">TEMPLATE</a><span>misc</span></li>
+          </ul>
+        </div>
+
+        <!-- ADD NEW CATEGORIES HERE -->
+        <!--
+        <div class="links-category">
+          <h4 class="links-cat-label">// your category</h4>
+          <ul>
+            <li><a href="#" target="_blank">link title</a><span>type</span></li>
+          </ul>
+        </div>
+        -->
+
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">virelune.xyz</span>
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+</body>
+</html>
